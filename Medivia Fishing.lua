@@ -13,7 +13,7 @@ local POS = {x = 31764, y = 32121, z = 7}       -- position where put rod on map
 
 local mode = false
 local fishingTime = 0
-Module.New("Medivia Fiahing", function()
+Module.New("Medivia Fishing", function()
     if Self.isConnected() then
         if not mode then
             Self.UseItemWithGround(ROD, POS.x, POS.y, POS.z, 0)
