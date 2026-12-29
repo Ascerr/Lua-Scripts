@@ -11,7 +11,7 @@ local config = {
 
 -- DON'T EDIT BELOW THIS LINE
 
-Module.New("Utrash door", function()
+Module.New("Use Piggy Banks", function()
     if Self.isConnected() then
     	local trash = Container.FindItem(config.trash)
     	if table.count(trash) > 1 then
