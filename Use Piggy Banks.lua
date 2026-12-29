@@ -5,7 +5,7 @@
 ]]
 
 local config = {
-	piggy_id = 2995,		-- id of new piggy bank item
+	piggy_id = {2995},		-- id of new piggy bank item
 	trash = {2996, 3492}	-- table of trash to throw out it under yourself
 }
 
